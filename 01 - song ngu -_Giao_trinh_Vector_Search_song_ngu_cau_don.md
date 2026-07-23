@@ -454,7 +454,7 @@ Khi đó ta có kết quả sau.
 dot product = cosine similarity
 ```
 
-V��i người mới, dùng cosine thường dễ an toàn hơn.  
+Với người mới, dùng cosine thường dễ an toàn hơn.  
 *For a beginner, using cosine is usually the safer choice.*
 
 ---
@@ -492,7 +492,7 @@ def cosine_similarity(a, b):
     return numerator / denominator
 ```
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```python
@@ -537,7 +537,7 @@ Ta có tình huống sau.
 - Ta muốn lấy `k` vector gần nhất.  
   *We want to take the `k` nearest vectors.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```text
@@ -610,10 +610,10 @@ O(N × d)
 - `d`: số chiều.  
   *`d`: the number of dimensions.*
 
-V��i 1.000 vector, brute-force có thể chấp nhận được.  
+Với 1.000 vector, brute-force có thể chấp nhận được.  
 *With 1,000 vectors, brute-force is acceptable.*
 
-V��i 1 tỷ vector, nó quá chậm cho truy vấn real-time.  
+Với 1 tỷ vector, nó quá chậm cho truy vấn real-time.  
 *With 1 billion vectors, it is too slow for real-time queries.*
 
 ## 4.5. Khái niệm cần nhớ
@@ -662,7 +662,7 @@ Dữ liệu thô                    / Raw data
 → build vector index           / build the vector index
 ```
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```text
@@ -690,7 +690,7 @@ Câu hỏi người dùng             / The user question
 Metadata là dữ liệu mô tả đi kèm vector.  
 *Metadata is descriptive data stored beside the vector.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```json
@@ -1242,7 +1242,7 @@ Recall đo số kết quả đúng của ANN.
 Ta so sánh con số này với exact search.  
 *We compare this number against exact search.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 - Exact Top-100 là đáp án chuẩn.  
@@ -1609,7 +1609,7 @@ Nó không quét toàn bộ database.
 Pre-filter lọc trước hoặc trong lúc ANN tìm kiếm.  
 *A pre-filter filters before or during the ANN search.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```text
@@ -1634,7 +1634,7 @@ ANN lấy kết quả trước.
 Sau đó hệ thống mới filter.  
 *Only then does the system filter.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 1. ANN lấy Top-10.  
@@ -1731,7 +1731,7 @@ Con số này chưa tính các phần sau.
 RAM và storage      / RAM and storage
 ```
 
-V��n đề không chỉ là CPU.  
+Vấn đề không chỉ là CPU.  
 *The problem is not only the CPU.*
 
 ## 12.3. Quantization
@@ -1743,7 +1743,7 @@ Quantization giảm độ chính xác số của vector.
 Mục đích là tiết kiệm bộ nhớ.  
 *The goal is saving memory.*
 
-V� dụ như sau.  
+Ví dụ như sau.  
 *Here is an example.*
 
 ```text

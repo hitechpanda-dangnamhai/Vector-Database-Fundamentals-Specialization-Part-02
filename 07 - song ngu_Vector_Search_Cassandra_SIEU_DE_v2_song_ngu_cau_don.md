@@ -949,7 +949,7 @@ Bạn **thu hẹp phạm vi** được.
 Khi đó bạn nên làm.  
 *In that case you should do it.*
 
-V� dụ là *"chỉ tìm trong danh mục giày thể thao"*.  
+Ví dụ là *"chỉ tìm trong danh mục giày thể thao"*.  
 *An example is *"search only inside the sports shoe category"*.*
 
 Máy khỏi phải lục cả kho.  
@@ -994,7 +994,7 @@ Nó **dán một tờ giấy "đã bỏ"** lên khối cũ.
 Tờ giấy này tên là **tombstone** — bia mộ.  
 *That note is called a **tombstone**.*
 
-V��n đề nằm ở đây.  
+Vấn đề nằm ở đây.  
 *Here is the problem.*
 
 Bạn **sửa hoặc xóa vector liên tục**.  
